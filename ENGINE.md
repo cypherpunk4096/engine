@@ -4,6 +4,18 @@
 
 **Live web publication:** <https://luv.pythai.net/engine.html>
 
+<p align="center">
+  <a href="https://app.uniswap.org/swap?chain=ethereum&amp;inputCurrency=0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48&amp;outputCurrency=0x2711111111683B8708cb9a48cBf36a51315F8254" title="Uniswap preset — USDC → LUV on Ethereum mainnet"><img src="https://luv.pythai.net/gfx/logo.png" alt="SHAMBA LUV — the gold binary heart" width="168" height="168"></a>
+</p>
+<p align="center">
+  <b><a href="https://app.uniswap.org/swap?chain=ethereum&amp;inputCurrency=0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48&amp;outputCurrency=0x2711111111683B8708cb9a48cBf36a51315F8254">🦄 USDC → LUV — the pair is preset, the amount is yours ❤</a></b><br>
+  <sub><a href="https://etherscan.io/token/0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48">USDC <code>0xA0b8…eB48</code></a> ·
+  <a href="https://etherscan.io/address/0x2711111111683B8708cb9a48cBf36a51315F8254#code">LUV <code>0x2711…8254</code> ✅ verified</a> ·
+  <a href="https://app.uniswap.org/tokens/ethereum/0x2711111111683B8708cb9a48cBf36a51315F8254">token page</a> ·
+  <a href="https://luv.pythai.net/view.html">live chart</a> ·
+  set slippage ~8–12% (LUV carries a 5% reflection fee)</sub>
+</p>
+
 > Preface. Emotonomics defined the field (see *Emotonomics: An Extension of Economics
 > for the Knowledge Economy*, published at
 > [emotonomics.html](https://luv.pythai.net/emotonomics.html); the companion markdown
